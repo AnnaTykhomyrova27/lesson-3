@@ -1,0 +1,56 @@
+.main-block{
+    width:600px;
+    background-image: linear-gradient(to bottom, #f09c9c, #e18599, #cc7099, #b15f9c, #824394);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.first-text{
+    padding: 25px;
+    color:#824394;
+}
+h1{
+    text-shadow:0px 0px 3px #895198,
+                0px 0px 6px #895198,
+                0px 0px 9px #895198,
+                0px 0px 12px #895198;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.photo{
+    display: flex;
+    justify-content: center;
+}
+.second-text{
+    padding: 25px;
+}
+.buttons{
+    display: flex
+}
+.first-button{
+    width:20%;
+    padding: 10px;
+    border: 2px solid #c87c7c;
+    border-radius: 10px;
+    background: #F5B2B2;
+    color: #824394;
+    box-shadow: 0px 0px 3px #c87c7c,
+                0px 0px 5px #c87c7c,
+                0px 0px 7px #c87c7c,
+                0px 0px 9px #c87c7c;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.second-button{
+    width:20%;
+    padding: 10px;
+    border: 2px solid #824394;
+    border-radius: 10px;
+    background: #874599;
+    margin-left: 30px;
+    color: #f09c9c;
+    box-shadow: 0px 0px 3px #824394,
+                0px 0px 5px #824394,
+                0px 0px 7px #824394,
+                0px 0px 9px #824394;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.last-text{
+    color:#f09c9c;
+}
